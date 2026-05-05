@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Profesional</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Bienvenido a MiProyecto</h1>
+        <p>Soluciones modernas para problemas reales.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Regístrate</h2>
+            <p>Completa el formulario para obtener más información.</p>
+            
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="username">Nombre Completo</label>
+                    <input type="text" id="username" placeholder="Ej. Juan Pérez" required>
+                    <span class="error-msg">El nombre es obligatorio.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+                    <span class="error-msg">Ingresa un correo válido.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Teléfono</label>
+                    <input type="tel" id="phone" placeholder="123456789" pattern="[0-9]{9,}" required>
+                    <span class="error-msg">Mínimo 9 dígitos numéricos.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Asunto</label>
+                    <input type="text" id="subject" placeholder="Motivo de contacto" required>
+                    <span class="error-msg">Por favor, indica un asunto.</span>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Datos</button>
+            </form>
+            <div id="successMessage" class="hidden">¡Registro exitoso!</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
